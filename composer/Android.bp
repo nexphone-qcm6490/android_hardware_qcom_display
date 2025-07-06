@@ -141,7 +141,7 @@ qticomposer3_cc_defaults {
                       "vendor.qti.hardware.display.config-V7-ndk",
                 ],
             },
-            conditions_default: {
+            v3_2: {
                 cflags: ["-DCOMPOSER3_V2"],
                 shared_libs: [
                      "android.hardware.graphics.composer3-V2-ndk",
